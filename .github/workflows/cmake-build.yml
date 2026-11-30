@@ -16,7 +16,7 @@ jobs:
       - name: Refresh apt indexes
         run: sudo apt-get update
       - name: Dependencies
-        uses: awalsh128/cache-apt-pkgs-action@v1.6.3
+        uses: awalsh128/cache-apt-pkgs-action@v2.0.0
         with:
           packages: zlib1g-dev libjpeg-dev libhdf5-dev
           version: 1.0 # bump to invalidate the package cache
