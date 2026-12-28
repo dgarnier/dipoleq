@@ -86,7 +86,7 @@ jobs:
 
       - name: Create Release and Changelog
         id: create-release
-        uses: release-drafter/release-drafter@v7
+        uses: release-drafter/release-drafter@v8
         with:
           tag: ${{ steps.get_version.outputs.version }}
           version: ${{ steps.get_version.outputs.version }}
